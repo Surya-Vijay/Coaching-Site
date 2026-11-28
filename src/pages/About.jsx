@@ -29,10 +29,12 @@ export default function About() {
 
       <h2 id="faculty">Our Faculty</h2>
       <p>Our teachers hold advanced degrees from leading universities and bring an average of 12 years of classroom experience. Every faculty member completes our internal teaching-excellence program and is reviewed through student feedback each term.</p>
-      <table className="table">
-        <thead><tr><th>Subject</th><th>Faculty strength</th><th>Average experience</th></tr></thead>
-        <tbody>{FACULTY.map(([s, n, y]) => <tr key={s}><td>{s}</td><td>{n}</td><td>{y}</td></tr>)}</tbody>
-      </table>
+      <div className="table-scroll" role="region" aria-label="Faculty information table" tabIndex={0}>
+        <table className="table">
+          <thead><tr><th>Subject</th><th>Faculty strength</th><th>Average experience</th></tr></thead>
+          <tbody>{FACULTY.map(([s, n, y]) => <tr key={s}><td>{s}</td><td>{n}</td><td>{y}</td></tr>)}</tbody>
+        </table>
+      </div>
 
       <h2 id="accreditation">Accreditation</h2>
       <p>Northfield Academy is a registered educational institution and follows an independent quality framework that includes annual academic audits, child-safety policies and transparent fee disclosure. Our curriculum is aligned with national board syllabi and international Olympiad standards.</p>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 741" width="1440" height="741" preserveAspectRatio="xMidYMid slice">
+  <rect width="1440" height="741" fill="#26c68e"/>
+  <polygon points="580,0 840,0 340,741 0,741 0,700" fill="#f0e65a"/>
+  <polygon points="830,0 1150,0 560,741 330,741" fill="#fdb940"/>
+  <polygon points="1150,0 1440,0 1440,741 700,741" fill="#2f7fcf"/>
+  <polygon points="360,741 1100,300 1440,300 1440,741" fill="#161616"/>
+  <polygon points="1040,360 1440,300 1440,741 1250,741" fill="#6a3fd0"/>
+  <polygon points="40,741 330,520 400,741" fill="#e8a63a" opacity=".9"/>
+  <polygon points="1440,0 1440,741 1300,741 1440,330" fill="#4b5ac8" opacity=".6"/></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#fdeccb"/><rect y="230" width="400" height="70" fill="#000" opacity=".07"/><g transform="translate(110 70) scale(1.2)">
+    <path d="M-34 90 Q-34 40 0 40 Q34 40 34 90 Z" fill="#c2407a"/>
+    <rect x="-7" y="30" width="14" height="14" fill="#e0a97a"/>
+    <circle cx="0" cy="12" r="22" fill="#e0a97a"/>
+    <path d="M-23 8 Q-22 -16 0 -16 Q22 -16 23 8 Q10 -2 -23 8Z" fill="#1a1a1a"/>
+    <circle cx="-8" cy="13" r="2" fill="#2b2b2b"/><circle cx="8" cy="13" r="2" fill="#2b2b2b"/>
+    <path d="M-7 23 Q0 29 7 23" stroke="#8a4b3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g><g transform="translate(210 76) scale(1.1)">
+    <path d="M-34 90 Q-34 40 0 40 Q34 40 34 90 Z" fill="#f2f2f2"/>
+    <rect x="-7" y="30" width="14" height="14" fill="#c68a5b"/>
+    <circle cx="0" cy="12" r="22" fill="#c68a5b"/>
+    <path d="M-23 8 Q-22 -16 0 -16 Q22 -16 23 8 Q10 -2 -23 8Z" fill="#8a8a8a"/>
+    <circle cx="-8" cy="13" r="2" fill="#2b2b2b"/><circle cx="8" cy="13" r="2" fill="#2b2b2b"/>
+    <path d="M-7 23 Q0 29 7 23" stroke="#8a4b3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g><g transform="translate(300 72) scale(1.15)">
+    <path d="M-34 90 Q-34 40 0 40 Q34 40 34 90 Z" fill="#f7c518"/>
+    <rect x="-7" y="30" width="14" height="14" fill="#a8693f"/>
+    <circle cx="0" cy="12" r="22" fill="#a8693f"/>
+    <path d="M-23 8 Q-22 -16 0 -16 Q22 -16 23 8 Q10 -2 -23 8Z" fill="#4a2f1b"/>
+    <circle cx="-8" cy="13" r="2" fill="#2b2b2b"/><circle cx="8" cy="13" r="2" fill="#2b2b2b"/>
+    <path d="M-7 23 Q0 29 7 23" stroke="#8a4b3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g><g transform="translate(200 60) scale(0.45)">
+  <path d="M-40 -60 H40 V-20 Q40 20 0 30 Q-40 20 -40 -20Z" fill="#f7c518"/>
+  <path d="M-40 -48 Q-70 -48 -62 -22 Q-56 -4 -34 -2" stroke="#e0a800" stroke-width="8" fill="none"/>
+  <path d="M40 -48 Q70 -48 62 -22 Q56 -4 34 -2" stroke="#e0a800" stroke-width="8" fill="none"/>
+  <rect x="-8" y="28" width="16" height="30" fill="#e0a800"/>
+  <rect x="-34" y="56" width="68" height="16" rx="3" fill="#8a5a1c"/>
+  <path d="M-22 -50 Q-22 -10 0 12" stroke="#fff3b0" stroke-width="6" fill="none" opacity=".7"/>
+  <path d="M0 -42 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2z" fill="#fff3b0"/></g></svg>

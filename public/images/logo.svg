@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="120" height="140" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8f1fb"/></linearGradient></defs>
+  <path d="M60 6 L112 24 V70 Q112 112 60 132 Q8 112 8 70 V24Z" fill="#ffb703"/>
+  <path d="M60 14 L104 29 V69 Q104 105 60 123 Q16 105 16 69 V29Z" fill="url(#g)"/>
+  <path d="M60 14 L104 29 V45 H16 V29Z" fill="#1b2161"/>
+  <path d="M60 22 L84 31 L60 40 L36 31Z" fill="#ffb703"/>
+  <text x="60" y="97" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="52" font-weight="700" fill="#1b2161">N</text>
+  <path d="M30 108 Q60 122 90 108" stroke="#1b2161" stroke-width="3" fill="none"/>
+  <rect x="34" y="112" width="52" height="12" rx="2" fill="#1b2161"/>
+  <text x="60" y="121" text-anchor="middle" font-family="Arial,sans-serif" font-size="7.5" font-weight="700" fill="#fff" letter-spacing="1">EXCELLENCE</text></svg>

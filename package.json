@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Northfield Academy website (React) with forms that forward to WhatsApp",
+  "description": "Coaching academy website starter template built with React, Vite, and Node.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

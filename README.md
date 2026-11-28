@@ -1,6 +1,8 @@
-﻿# Northfield Academy website
+﻿# Coaching academy website starter
 
-A React website (Vite + React Router) with a small Node server that receives the enquiry / contact / career forms and sends each one to a Telegram chat.
+A starter template for a coaching academy website, built with React, Vite, and a small Node server. The server receives enquiry / contact / career forms and can send notifications to Telegram or WhatsApp, depending on the configured provider.
+
+> **Template/demo only:** This is not a finished or verified website for a real academy. Names, addresses, contact details, fees, staff, policies, and images are sample content. Replace and verify them before presenting or selling the site as an actual academy's website.
 
 > `legacy-static/` is the first, plain HTML version of the site. It is only a backup and is not needed to run the site.
 
@@ -42,7 +44,7 @@ Copy `.env.example` to `.env` and fill it in. Never share or upload `.env`: it h
 3. Open `https://api.telegram.org/bot<TOKEN>/getUpdates` in a browser and copy the number after `"chat":{"id":`.
 4. Put both values in `.env` and restart the server.
 
-Every submitted form is also saved in `enquiries.jsonl`, so nothing is lost if Telegram is down. This file contains personal details: keep it private and empty it before handing the project over.
+Every submitted form is also saved in `enquiries.jsonl`, so nothing is lost if notification delivery is unavailable. This file contains personal details: keep it private and empty it before handing the project over.
 
 ## Before the site goes live: checklist
 
@@ -61,7 +63,7 @@ Every submitted form is also saved in `enquiries.jsonl`, so nothing is lost if T
 | `src/pages/` | One file per page |
 | `src/components/` | Header, footer, slider, forms, popups |
 | `src/styles/style.css` | All styling. The look (indigo + amber, rounded cards) is in the block "Theme v2" at the end; the colours are plain hex values you can search and replace. |
-| `server/enquiry.js` | Form checking and Telegram sending |
+| `server/enquiry.js` | Form checking and Telegram/WhatsApp notifications |
 | `server/site.js` | Site address (`BASE_PATH`) and list of pages (`ROUTES`) |
 
 **Change the address `/northfield-academy/`:** edit `BASE_PATH` in `server/site.js`. Use `'/'` to serve the site from the domain root.

@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "coaching-institute-site-template",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-28",
+  "vars": {
+    "NOTIFY_PROVIDER": "telegram"
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/api/*",
+      "/about*",
+      "/admission*",
+      "/student-corner*",
+      "/facilities*",
+      "/gallery*",
+      "/career*",
+      "/contact*",
+      "/privacy*"
+    ]
+  }
+}

@@ -3,3 +3,6 @@ dist/
 .env
 enquiries.jsonl
 *.log
+.dev.vars
+.dev.vars.*
+!.dev.vars.example

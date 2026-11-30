@@ -24,7 +24,21 @@ npm run build     # creates the dist/ folder
 npm start         # serves dist/ and the forms on the port in .env (default 3000)
 ```
 
-The forms need the Node server, so host it somewhere that runs Node (Render, Railway, a VPS...). Pure static hosts such as Netlify or GitHub Pages will show the site but **the forms will not send**.
+For the Node deployment, the forms need the Node server, so host it somewhere that runs Node (Render, Railway, a VPS...). Or use the Cloudflare Workers setup below, which serves the static site and handles form notifications without a Node server.
+
+### Cloudflare Workers + Static Assets
+
+The Cloudflare build uses the domain root (`/`) without changing the existing Node build path. Each customized client site should use its own Worker and its own notification secrets; set a unique Worker `name` in `wrangler.jsonc` if deploying multiple copies into the same Cloudflare account.
+
+The Cloudflare CLI requires Node.js 22.12 or newer. The existing Node server remains compatible with Node.js 18 and newer.
+
+1. Run `npx wrangler login` and `npm run deploy:cloudflare` for the initial deployment.
+2. Add the provider credentials to that Worker as secrets. For Telegram, run `npx wrangler secret put TELEGRAM_TOKEN` and `npx wrangler secret put TELEGRAM_CHAT_ID`. Wrangler prompts for each value; do not put credentials in `wrangler.jsonc`, `VITE_*` variables, or source files.
+3. Run `npm run deploy:cloudflare` again after setting the secrets.
+
+For local Worker development, copy `.dev.vars.example` to `.dev.vars`, fill in test credentials, then run `npm run build:cloudflare` followed by `npm run dev:cloudflare`. `.dev.vars` is ignored by Git. Change the non-secret `NOTIFY_PROVIDER` value in `wrangler.jsonc` to `callmebot` or `meta` to use those providers; put their required credentials (`WA_TO`, `CALLMEBOT_KEY`, or `META_PHONE_ID` and `META_TOKEN`) in Worker secrets as well.
+
+The Worker does not save enquiries to a file or database. It reports an error to the form if notification delivery fails, so the visitor can retry. Check Cloudflare's current Workers plan limits before putting multiple client sites into production.
 
 ## Settings (`.env`)
 
@@ -65,6 +79,8 @@ Every submitted form is also saved in `enquiries.jsonl`, so nothing is lost if n
 | `src/styles/style.css` | All styling. The look (indigo + amber, rounded cards) is in the block "Theme v2" at the end; the colours are plain hex values you can search and replace. |
 | `server/enquiry.js` | Form checking and Telegram/WhatsApp notifications |
 | `server/site.js` | Site address (`BASE_PATH`) and list of pages (`ROUTES`) |
+| `worker/index.js` | Cloudflare form API and static-page routing |
+| `shared/enquiry.js` | Form validation and notification-message formatting shared by Node and Cloudflare |
 
 **Change the address `/northfield-academy/`:** edit `BASE_PATH` in `server/site.js`. Use `'/'` to serve the site from the domain root.
 
@@ -72,6 +88,6 @@ Every submitted form is also saved in `enquiries.jsonl`, so nothing is lost if n
 
 ## Forms
 
-Phone numbers must be 10-digit Indian mobile numbers (starting with 6, 7, 8 or 9; `+91`, `91` or `0` in front is accepted). The rule lives in `src/utils/validate.js` (browser) and `server/enquiry.js` (server): change both together.
+Phone numbers must be 10-digit Indian mobile numbers (starting with 6, 7, 8 or 9; `+91`, `91` or `0` in front is accepted). The rule lives in `src/utils/validate.js` (browser) and `shared/enquiry.js` (server and Worker): change both together.
 
 

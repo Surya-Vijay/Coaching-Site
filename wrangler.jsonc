@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "coaching-institute-site-template",
+  "name": "coaching-site",
   "main": "worker/index.js",
   "compatibility_date": "2026-11-28",
   "vars": {
